@@ -32,16 +32,17 @@ Use the same procedure for the other run directories. A compatible Enzo binary, 
 
 ## Seeded artificial-SN event schedule
 
-`sn-events-fiducial-seed42.txt` contains **100 events from 2.5 to 250 Myr
-inclusive**, separated by 2.5 Myr (0.4 SN/Myr). The first 43 rows, through
-107.5 Myr, are unchanged from the original archived schedule. Extending the
+`sn-events-fiducial-seed42.txt` contains **200 events from 2.5 to 500 Myr
+inclusive**, separated by 2.5 Myr (0.4 SN/Myr). The first 100 rows, through
+250 Myr, are unchanged from the previous table, including all 43 original
+archived events through 107.5 Myr. Extending the
 schedule deliberately continues artificial driving beyond the historical
 DD0108 shutdown; it does not stop automatically relative to first-star birth.
 
 Rebuild the table from this directory:
 
 ```bash
-python3 generate_sn_events.py --end-myr 250 > sn-events-fiducial-seed42.txt
+python3 generate_sn_events.py --end-myr 500 > sn-events-fiducial-seed42.txt
 ```
 
 The generator follows the uniform-cylinder geometry in Enzo's
